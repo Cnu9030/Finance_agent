@@ -1,0 +1,10 @@
+{
+  "buildCommand": "pip install -r requirements.txt",
+  "framework": "python",
+  "runtime": "python@3.11",
+  "env": [
+    "TELEGRAM_BOT_TOKEN",
+    "GOOGLE_SHEET_NAME",
+    "GOOGLE_APPLICATION_CREDENTIALS"
+  ]
+}
