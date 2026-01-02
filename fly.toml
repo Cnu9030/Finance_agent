@@ -1,0 +1,10 @@
+app = "finance-agent-bot"
+
+[build]
+  builder = "paketobuildpacks/builder:base"
+
+[env]
+  PYTHONUNBUFFERED = "1"
+
+[processes]
+  app = "python main.py"
