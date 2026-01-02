@@ -1,0 +1,22 @@
+{
+  "builds": [
+    {
+      "src": "api/telegram_webhook.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/webhook",
+      "dest": "api/telegram_webhook.py"
+    },
+    {
+      "src": "/health",
+      "dest": "api/telegram_webhook.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "api/telegram_webhook.py"
+    }
+  ]
+}
